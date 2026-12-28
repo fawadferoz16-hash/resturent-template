@@ -2418,12 +2418,30 @@ body.modal-open { overflow: hidden; }
 .ai-chat-send:hover { background: var(--accent-warm); }
 .ai-chat-send:disabled, .ai-chat-input:disabled { opacity: 0.6; cursor: not-allowed; }
 
+.footer-credit {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
 .footer-powered {
   margin: 0;
   font-size: 13px;
   font-weight: 600;
   letter-spacing: 0.04em;
   color: var(--accent-warm);
+}
+.footer-powered-link {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  opacity: 0.85;
+  transition: opacity 180ms ease, color 180ms ease;
+}
+.footer-powered-link:hover {
+  opacity: 1;
+  color: var(--accent);
 }
 @media (max-width: 700px) {
   .ai-chat-panel {
